@@ -28,7 +28,7 @@ I studied Data Science at UPV, spent a year in Norway, and worked on disease-pro
 
 - **Deloitte · Junior AI & Data Science · Present.** Build assistants and agent workflows. 
 - **EMBL-EBI · Visiting Researcher, Ewan Birney Group · Jan–Aug 2026.** Contributed to adapting the Delphi-2M disease-progression model to the Norwegian HUNT cohort.
-- **Urobora · Software Developer Intern · Oct 2024–Feb 2025.** Creation of intelligent agents using advanced techniques such as prompt engineering and integration with third-party APIs to extend their capabilities.
+- **Radical100 (Tech Consulting) · Software Developer Intern · Oct 2024–Jun 2025.** Creation of intelligent agents using advanced techniques such as prompt engineering and integration with third-party APIs to extend their capabilities.
 - **Sigma Data Club · Student builder.** Worked in teams on AI and data projects for companies through hackathons
 
 ## How I Work
