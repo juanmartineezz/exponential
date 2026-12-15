@@ -1,6 +1,6 @@
 # Juan Martínez Urdaci
 
-**Best with:** Python · FastAPI · Azure OpenAI · Azure AI Search · RAG · AI Agents · Transformers · Claude Code · LLM
+**Best with:** Python · API · FastAPI · Azure OpenAI · Azure AI Search · RAG · AI Agents · Transformers · Claude Code · LLM
 **Familiar with:** SQL and PostgreSQL · Docker · PyTorch · Neo4j · AWS · GCP · N8N · R 
 
 💡 **TL;DR:** I’m an applied AI engineer. I like getting from “could this work?” to something people can try and a test that tells me whether it got better. At Deloitte, I cut a RAG assistant’s average response time from 15.1s to 4.2s in a 10-query benchmark. I’ve also evaluated a clinical model on Norwegian hospital data and helped build a web app that compares Landsat imagery with ground observations, winning Best Scientific Project with my team at NASA Space Apps Valencia. I’m looking for a small team where I can own a problem from the first user conversation to the thing we ship.
