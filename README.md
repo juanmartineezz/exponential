@@ -13,7 +13,7 @@ I studied Data Science at UPV, spent a year in Norway, and worked on disease-pro
 
 - **Made an enterprise RAG assistant faster and cheaper to run.** In a 100-query Azure benchmark, I reduced average response latency by **72% (15.1s to 4.2s)** and estimated LLM cost per response by **74%**. In separate regression runs, the number of multi-turn scenarios that passed rose from **8/20 to 20/20**.
 - **Tested whether a US-trained clinical model transferred to Norwegian hospital data.** For my undergraduate thesis, I evaluated MOTOR without fine-tuning on the HUNT cohort of **54,675 participants**. The study achieved **0.821 ROC-AUC** for one-year heart attack prediction. [Read the thesis](https://riunet.upv.es/entities/publication/2c6e01ef-a7f7-4a5d-99a7-25482e95a4ba).
-- **Won Best Scientific Project with SparkEDLandsat at NASA Space Apps Challenge Valencia 2024.** For the Landsat Reflectance Data challenge: https://lnkd.in/dtBv2gwP](https://www.youtube.com/watch?v=NFKgTvsQ2KA&feature=youtu.be)), our team built a web app where users could pick a location on a map, compare satellite reflectance with real-time ground observations, and get notified about upcoming Landsat passes.
+- **Won Best Scientific Project with SparkEDLandsat at NASA Space Apps Challenge Valencia 2024.** For the Landsat Reflectance Data challenge: (https://www.youtube.com/watch?v=NFKgTvsQ2KA&feature=youtu.be)), our team built a web app where users could pick a location on a map, compare satellite reflectance with real-time ground observations, and get notified about upcoming Landsat passes.
 
 ### Most-Prideful Builds
 
